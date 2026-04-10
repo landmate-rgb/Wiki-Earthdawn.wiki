@@ -7,7 +7,7 @@
 - [Regiones](#regiones)
 
 ## Campaña
-[13ª Era](:/b45aef441aa4423aa32e2b17c85615e0)  
+[13ª Era]https://github.com/landmate-rgb/Wiki-Earthdawn/wiki/Campa%C3%B1a/266bd4f693e984f4c906c597d3e6f32070f9cfd3 
 [Desarrollo](:/266bd4f693e984f4c906c597d3e6f32070f9cfd3)
 
 ## Clases de personaje

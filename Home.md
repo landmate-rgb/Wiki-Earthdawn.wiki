@@ -8,7 +8,7 @@
 
 ## Campaña
 [13ª Era](:/b45aef441aa4423aa32e2b17c85615e0)  
-[Desarrollo](:/55531d6fe493467cab7e23852e0180cb)
+[Desarrollo](:/)
 
 ## Clases de personaje
 [Clérigos: Conductos de un Ideal](:/c5803ca130464b39b21eb9ac45907434)
